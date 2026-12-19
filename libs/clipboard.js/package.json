@@ -23,7 +23,7 @@
     "babelify": "^7.3.0",
     "bannerify": "Vekat/bannerify#feature-option",
     "browserify": "^14.3.0",
-    "chai": "^3.5.0",
+    "chai": "^6.0.0",
     "install": "^0.9.6",
     "karma": "^1.6.0",
     "karma-browserify": "^5.1.1",
