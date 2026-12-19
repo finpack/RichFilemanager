@@ -33,7 +33,7 @@
   "devDependencies": {
     "mocha-phantomjs": "4.0.1",
     "standard": "6.0.7",
-    "uglify-js": "2.6.1"
+    "uglify-js": "2.8.29"
   },
   "scripts": {
     "test": "standard *.js js/*.js test/*.js && mocha-phantomjs test/index.html",
