@@ -26,7 +26,7 @@
     "gulp-eslint": "^3.0.1",
     "gulp-flowtype": "^1.0.0",
     "gulp-rename": "^1.2.2",
-    "gulp-replace": "^0.5.3",
+    "gulp-replace": "^0.6.0",
     "gulp-shell": "^0.4.2",
     "gulp-uglify": "^2.0.0",
     "gulp-umd": "^0.2.0",
