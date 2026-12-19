@@ -43,7 +43,7 @@
   "license": "MIT",
   "main": "js/jquery.fileupload.js",
   "devDependencies": {
-    "bower-json": "0.6.0",
+    "bower-json": "0.8.4",
     "grunt": "0.4.5",
     "grunt-bump-build-git": "1.1.2",
     "grunt-contrib-jshint": "0.11.2"
