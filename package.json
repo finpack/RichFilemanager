@@ -25,7 +25,7 @@
   "homepage": "https://github.com/servocoder/RichFilemanager#readme",
   "devDependencies": {
     "grunt": "^1.0.1",
-    "grunt-contrib-concat": "^1.0.1",
+    "grunt-contrib-concat": "^2.0.0",
     "grunt-contrib-cssmin": "^1.0.1",
     "grunt-contrib-uglify": "^1.0.1",
     "grunt-sass": "^2.1.0",
