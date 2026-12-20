@@ -23,7 +23,7 @@
     "gulp-debug": "^2.1.2",
     "gulp-dest": "^0.2.2",
     "gulp-htmlcomb": "0.1.0",
-    "gulp-iconfont": "^3.0.2",
+    "gulp-iconfont": "^12.0.0",
     "gulp-jscs": "^2.0.0",
     "gulp-jshint": "^1.11.0",
     "gulp-load-plugins": "^1.0.0-rc.1",
